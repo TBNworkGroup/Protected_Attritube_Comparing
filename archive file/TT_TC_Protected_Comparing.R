@@ -13,12 +13,12 @@ library(tidyr)
 library(purrr)
 
 #import data ====
-TC_taxon <- read.csv("input/TC/TaiCOL_taxon_20260625.csv")
-TC_taxon_api <- read.csv("input/TC/TCsplist_20260722.csv")
-TT_name <- read.csv("input/TT/taxatree_20260729.csv")
+TC_taxon <- read.csv("input/TC/TaiCOL_taxon_20261030.csv")
+TC_taxon_api <- read.csv("input/TC/TCsplist_20261208.csv")
+TT_name <- read.csv("input/TT/taxatree_20261209.csv")
 
-TC_version <- "20260722"
-TT_version <- "20260729"
+TC_version <- "20261208"
+TT_version <- "20261209"
 
 #篩選重要欄位 ====
 TT_selected <- TT_name %>%
