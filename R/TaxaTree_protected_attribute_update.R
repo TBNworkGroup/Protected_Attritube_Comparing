@@ -19,10 +19,11 @@ library(tibble)
 
 TC_version     <- "20261208"   # TaiCOL API 名錄 (TCsplist)
 TC_taxon_ver   <- "20261030"   # TaiCOL taxon 全表 (僅用來補 kingdom / class)
-TT_version     <- "20261209"
+TT_version     <- "20261222"
 
 redlist_classes_default <- c("Actinopterygii", "Aves", "Amphibia", "Reptilia", "Mammalia")
 redlist_date_default <- "2024-12-01"
+redlist_date_override <- c(Aves = "2024-01-01")   # 個別 class 的例外日期(優先於 default)
 
 # 昆蟲依目/科分別訂出版年月(不在下列範圍內的昆蟲視為尚無紅皮書出版年月 => NA)
 odonata_order      <- "Odonata"                      # 蜻蜓目
@@ -112,6 +113,7 @@ calc_sensitive <- function(df, iucn_col, prot_col, red_col) {
 redlist_date <- function(class, order, family, value) {
   case_when(
     is.na(value)                    ~ NA_character_,
+    class %in% names(redlist_date_override)   ~ unname(redlist_date_override[class]),
     class %in% redlist_classes_default ~ redlist_date_default,
     class == "Insecta" & order == odonata_order          ~ odonata_date,
     class == "Insecta" & family %in% butterfly_families  ~ butterfly_date,
@@ -119,6 +121,19 @@ redlist_date <- function(class, order, family, value) {
   )
 }
 
+# 把各種日期寫法統一成 "YYYY-MM" 再比較:
+#   "2024/12"、"2024-12"、"2024-12-01"、"2024/12/1"  (4位數年)
+#   "Dec-24"、"Dec 24"                                  (Excel 轉出的 月份縮寫-2位數年)
+norm_ym <- function(x) {
+  m1 <- str_match(x, "(\\d{4})\\D+(\\d{1,2})")
+  m2 <- str_match(x, "^([A-Za-z]{3})[-/ ](\\d{2})$")
+  mon <- match(str_to_title(m2[, 2]), month.abb)
+  case_when(
+    !is.na(m1[, 1]) ~ sprintf("%s-%02d", m1[, 2], suppressWarnings(as.integer(m1[, 3]))),
+    !is.na(mon)     ~ sprintf("20%s-%02d", m2[, 3], mon),
+    TRUE            ~ NA_character_
+  )
+}
 # 2 對照字典 ====
 lab_iucn <- c(
   NE = "未評估（NE, Not Evaluated）",
@@ -287,7 +302,7 @@ date_check <- compare.table %>%
   filter(comparison_name, kingdom == "Animalia") %>%
   mutate(redlistTW_date = redlist_date(class, order, family, corrected_redlistTW)) %>%
   filter(!is.na(redlistTW_date),
-         coalesce(categoryRedlistVersionTW, "") != redlistTW_date) %>%
+         coalesce(norm_ym(categoryRedlistVersionTW), "") != norm_ym(redlistTW_date)) %>%
   transmute(taxonUUID, taxonRank, kingdom, class, order, family, simplifiedScientificName,
             corrected_redlistTW, current_date = categoryRedlistVersionTW, redlistTW_date,
             source_process = "redlistTW_date")

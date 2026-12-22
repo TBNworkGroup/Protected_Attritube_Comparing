@@ -1,0 +1,73 @@
+﻿"taxonUUID","taxonRank","kingdom","simplifiedScientificName","corrected_iucn","corrected_protected","corrected_redlistTW","sensitiveCategory","sensitive"
+"c859992b-7166-46af-8889-3b0a45f24cbc","species","Animalia","Paratriacanthodes retrospinis","CR",,,,"輕度"
+"ecbad055-a7cb-4e58-b043-584821ae06ad","species","Animalia","Schismatogobius roxasi",,,,"輕度",
+"c81bfeae-286f-4a31-aa97-fb855fbdd0b7","species","Animalia","Gracila albomarginata",,,,"輕度",
+"65253829-bc37-43ba-9033-3722241e9fbf","species","Animalia","Coris aygula","LC",,,"輕度",
+"a3d77668-4348-44f7-9443-abfb6a4eed7d","species","Animalia","Cyprinus carpio","LC",,"LC","輕度",
+"c04eb7ce-0b9b-4dfd-9e7d-74c5df6d7067","species","Animalia","Emberiza rustica","NT",,"NA","輕度",
+"ce128479-d544-417d-a4c2-d1d715a7673f","species","Animalia","Circus aeruginosus","LC","II",,,"輕度"
+"e486a442-46fe-47b3-a92a-d80d7c72b5e4","species","Animalia","Anas luzonica","LC",,"NA","輕度",
+"d30e83f8-1e07-4549-8c5f-8e98fe9982a7","species","Animalia","Mobula japanica",,,,"輕度",
+"34b8e4bb-e743-4a9c-8df2-714d91af0170","species","Animalia","Dasyatis ushiei",,,,"輕度",
+"9e8d166a-c077-43fc-b599-d360e3629209","species","Animalia","Rhinobatos formosensis",,,,"輕度",
+"ca178842-256f-4d8d-9a4b-e9d0895b0333","species","Animalia","Centrophorus lusitanicus",,,,"輕度",
+"4b366713-e73a-4da9-a691-d42d85365a11","species","Animalia","Stegostoma fasciatum",,,,"輕度",
+"a225e20b-9a77-4033-b833-fc8db006fdec","species","Animalia","Balaenoptera taiwanica",,,,"輕度",
+"753e5e65-e61b-4f35-93ed-9a82ac052a0b","species","Animalia","Cymbiola nobilis",,,,"輕度",
+"4b0f38c1-b6f8-471e-9d7e-8e510ec6ef42","species","Animalia","Millepora murrayi",,,,"輕度",
+"b74a5885-a88d-43b5-9a93-07787cc1f700","species","Animalia","Acropora danai",,,,"輕度",
+"876d481d-b826-416a-9742-fd7a8c39ad29","species","Animalia","Acropora rosaria",,,,"輕度",
+"f2600c6e-51ea-42cc-bd45-ae6d12541783","species","Animalia","Lophelia pertusa",,,,"輕度",
+"e55396c3-7ff9-472f-839e-b1fb1d06b4c2","species","Animalia","Eurema drona",,,"VU",,"輕度"
+"5d0847b6-4791-4048-b264-c6a4fe9a8667","species","Animalia","Aporia gigantea",,,"VU",,"輕度"
+"a4ce0858-6ccf-43c4-b6f0-4797513c6b7a","species","Animalia","Ceriagrion melanurum",,,"CR",,"輕度"
+"66a8a938-8c1e-4eaf-a901-92f3c075582a","species","Animalia","Ceriagrion nipponicum",,,"CR",,"輕度"
+"7b64cfce-b461-4873-979e-8fb5b53e2bda","species","Animalia","Mortonagrion hirosei",,,"CR",,"輕度"
+"6780f963-aa39-4874-af70-22b2c9d6ff14","species","Animalia","Cephalaeschna risi",,,"VU",,"輕度"
+"16ae30e4-901b-44d0-993c-d457d11f0b36","species","Animalia","Gynacantha saltatrix",,,"EN",,"輕度"
+"49f8ec96-9627-418a-b7db-b60e158d494b","species","Animalia","Ischnura rubilio",,,"CR",,"輕度"
+"15776791-e11b-470f-aaeb-dfb50eeb8eac","species","Animalia","Sarasaeschna tsaopiensis",,,"EN",,"輕度"
+"98d556d5-c027-4367-8b57-7741495f6ac0","species","Animalia","Sarasaeschna chiangchinlii",,,"VU",,"輕度"
+"d7183cdf-acca-44b7-940d-feed3af27e52","species","Animalia","Sarasaeschna kaoi",,,"CR",,"輕度"
+"8cb4223c-dfaf-472f-a8b5-fa1c7144d735","species","Animalia","Anisogomphus maacki",,,"VU",,"輕度"
+"4b50189e-6bba-4801-9d76-59ab4f676618","species","Animalia","Asiagomphus pacificus",,,"VU",,"輕度"
+"0311ee4f-e15e-4972-a57c-23617e555752","species","Animalia","Asiagomphus perlaetus",,,"EN",,"輕度"
+"df8d1a1d-124c-4607-b9c2-533ae2d6460d","species","Animalia","Chlorogomphus brevistigma",,,"NT","輕度",
+"5a9082e4-fbc9-45d6-b29b-96d3f4383cf1","species","Animalia","Aristocypha baibarana",,,"CR",,"輕度"
+"a883838f-1444-44d4-a63a-3d8dc5802ba5","species","Animalia","Rhinocypha taiwana",,,"EN",,"輕度"
+"7e1f4500-494a-4bb6-aaee-8f0fe7e7225e","species","Animalia","Libellago lineata",,,"EN",,"輕度"
+"0a4cbe68-8a9b-4863-b8a0-d161819a4596","species","Animalia","Nannophya pygmaea",,,"EN",,"輕度"
+"03aef23e-a178-427b-8027-195914baf14e","species","Animalia","Nannophyopsis clara",,,"EN",,"輕度"
+"0fee45b5-fb52-40e1-83dd-9bee2833e549","species","Animalia","Neurothemis tullia",,,"CR",,"輕度"
+"70de0277-836f-4c40-9e02-90a2b3999a02","species","Animalia","Orthetrum albistylum",,,"CR",,"輕度"
+"d78768be-9da1-4a87-858b-5906e03b19b5","species","Animalia","Orthetrum pruinosum",,,"EN",,"輕度"
+"62ad55f6-44cc-4ef6-af9e-4ee0baf473b2","species","Animalia","Rhyothemis severini",,,"EN",,"輕度"
+"cfccfc6c-89bd-498e-8ed1-22996fbf6a53","species","Animalia","Sympetrum nantouensis",,,"EN",,"輕度"
+"dc638eb5-5456-451e-b504-918ae78f9d16","species","Animalia","Sympetrum baccha",,,"RE",,"輕度"
+"245efa49-df68-4266-9534-01f41200e0c4","species","Animalia","Agrionoptera insignis",,,"EN",,"輕度"
+"2b534b7d-9bc5-4a7c-b20a-d41763c058bd","species","Animalia","Onychargia atrocyana",,,"EN",,"輕度"
+"9863ee73-4688-4093-91be-ddf84172609b","species","Animalia","Gomphidia fukienensis",,,"EN",,"輕度"
+"9292e860-0505-469c-b055-1fc1ce525b6f","species","Animalia","Macromia daimoji",,,"EN",,"輕度"
+"bd7d5a45-f55a-4fbe-aaff-6762cbe5bbd1","species","Animalia","Macromidia ishidai",,,"CR",,"輕度"
+"059c6715-5b60-4df7-8a4c-7a6c848d7e4e","species","Animalia","Somatochlora taiwana",,,"CR",,"輕度"
+"abe37b35-c2be-4a6b-b303-f752e666b7f5","species","Animalia","Hemicordulia mindana",,,"EN",,"輕度"
+"2cadf583-a820-44e7-8c2c-293710e69d35","species","Animalia","Sinolestes edita",,,"EN",,"輕度"
+"a10973e9-a5d0-4158-b18b-a009bf8b7295","species","Podiata","Armillaria matsutake",,,,"輕度",
+"f1a9fbcd-2ea6-442e-b45d-04cdc6fea8f8","species","Podiata","Trichoglossum walteri",,,,"輕度",
+"d8f135eb-fdfd-4c57-8409-4c593ea75712","infraspecies","Animalia","Anarhynchus mongolus mongolus","EN",,"LC",,"輕度"
+"2d70d761-6b25-49b0-8039-719a68adbc28","infraspecies","Animalia","Podiceps auritus auritus","VU",,"NA",,"輕度"
+"46c2db6d-a1b7-4294-927d-1a734d0437b7","infraspecies","Animalia","Libellago lineata lineata",,,"EN",,"輕度"
+"2923e97c-4957-4f18-98bb-c03f193cc24e","infraspecies","Animalia","Neurothemis tullia tullia",,,"CR",,"輕度"
+"839c6d29-fcfd-4ba3-8391-d413e18f79bc","infraspecies","Animalia","Orthetrum albistylum speciosum",,,"CR",,"輕度"
+"67449ef9-01f6-46d8-84aa-753183d327ef","infraspecies","Animalia","Orthetrum pruinosum clelia",,,"EN",,"輕度"
+"17cae73a-6031-4ab9-a152-f0b0c377148b","infraspecies","Animalia","Sympetrum baccha baccha",,,"RE",,"輕度"
+"1e074759-3908-4d78-b9e3-f86841e4a566","infraspecies","Animalia","Agrionoptera insignis similis",,,"EN",,"輕度"
+"0a4fabfe-7f53-4e04-a367-3f06dad89654","infraspecies","Animalia","Hemicordulia mindana nipponica",,,"EN",,"輕度"
+"6522d339-ae75-4202-8bfa-a09b94dcd662","species","Animalia","Helopsaltes pleskei","LC",,"NA","輕度",
+"02751597-aa53-4e53-a842-e262344e149e","species","Animalia","Hemitrygon bennettii",,,,"輕度",
+"e6a3dfc3-82eb-4727-bcb3-3673f7307f43","species","Podiata","Homophron spadiceum",,,,"輕度",
+"49e408b8-ce53-403b-99b4-8ef9bd3d42ea","species","Animalia","Turbinaria mesenterina","LC",,,"輕度",
+"4a5f428f-1210-477d-9ae7-a693b1309150","species","Animalia","Turbinaria reniformis","LC",,,"輕度",
+"8a3c8b1e-1935-4849-b417-529f9652e77a","species","Animalia","Turbinaria stellulata","LC",,,"輕度",
+"bbca84f0-ff9c-4c50-afe0-adad9b17ce28","species","Animalia","Euthygomphus koxingai",,,"VU",,"輕度"
+"f4ed5299-aee4-440c-abee-ccb79206adea","species","Animalia","Quadratus nelsoni",,,,"輕度",
